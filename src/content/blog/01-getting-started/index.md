@@ -71,3 +71,5 @@ export const SOCIALS: Socials = [
 | :---- | :-- | :-----------|
 | NAME | Yes | Displayed in contact section as a link. |
 | HREF | Yes | External url to social media profile. |
+
+Esse aqui é somente um teste
